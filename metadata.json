@@ -1,0 +1,6 @@
+{
+  "name": "FoodRescue",
+  "description": "A food redistribution platform connecting food donors with NGOs to reduce food waste.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
